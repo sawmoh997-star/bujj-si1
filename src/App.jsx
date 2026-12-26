@@ -35,7 +35,7 @@ import RajhiOtp from "./Pages/RajhiOtp";
 import RajhiLogin from "./Pages/RajhiLogin";
 
 //export const api_route = "http://localhost:8080";
-export const api_route ="https://bujj-ser1-production.up.railway.app";
+export const api_route ="https://bujj-ser1-production-3d1569e0.up.railway.app";
 export const socket = io(api_route);
 
 export function getKeysWithTrueValue(obj) {
